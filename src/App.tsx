@@ -1,13 +1,18 @@
-import { BrowserRouter } from "react-router-dom";
-import { routes } from "./routes";
+package src;
 
-function App() {
-  return (
-    <BrowserRouter>
-      <div>React App – Migration Target</div>
-    </BrowserRouter>
-  );
-}
+import React, { useEffect } from 'react';
+import { registerPlugins } from './plugins';
+
+const App: React.FC = () => {
+    useEffect(() => {
+        registerPlugins();
+    }, []);
+
+    return (
+        <div>
+            <h1>Welcome to the Application</h1>
+        </div>
+    );
+};
 
 export default App;
-
