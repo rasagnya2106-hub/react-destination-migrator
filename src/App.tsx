@@ -1,13 +1,15 @@
-import { BrowserRouter } from "react-router-dom";
-import { routes } from "./routes";
+package src;
 
-function App() {
-  return (
-    <BrowserRouter>
-      <div>React App – Migration Target</div>
-    </BrowserRouter>
-  );
-}
+import React from 'react';
+import { BrowserRouter } from 'react-router-dom';
+import AppRoutes from './AppRoutes';
+
+const App: React.FC = () => {
+    return (
+        <BrowserRouter>
+            <AppRoutes />
+        </BrowserRouter>
+    );
+};
 
 export default App;
-

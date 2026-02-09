@@ -1,0 +1,42 @@
+package UserInfoScreen;
+
+body {
+    background-color: var(--firebaseNavy);
+}
+
+.circular-image {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.default-icon {
+    width: 50px;
+    height: 50px;
+}
+
+.greeting {
+    color: var(--greetingColor);
+    font-size: 24px;
+}
+
+.name {
+    color: var(--nameColor);
+    font-size: 20px;
+}
+
+.email {
+    color: var(--emailColor);
+    font-size: 16px;
+}
+
+.sign-out-button {
+    background-color: red;
+    color: white;
+    font-size: 18px;
+}
+
+.loading-spinner {
+    color: white;
+}
